@@ -1,0 +1,46 @@
+package:
+  name: js-bigints
+  dependencies:
+    - integers
+    - maybe
+    - prelude
+  test:
+    main: Test.Main
+    dependencies:
+      - arrays
+      - assert
+      - console
+      - debug
+      - effect
+      - foldable-traversable
+      - newtype
+      - quickcheck
+      - quickcheck-laws
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    arrays:
+      git: "https://github.com/0x000000000000000000001/pypurs-arrays.git"
+      ref: "main"
+    assert:
+      git: "https://github.com/0x000000000000000000001/pypurs-assert.git"
+      ref: "main"
+    console:
+      git: "https://github.com/0x000000000000000000001/pypurs-console.git"
+      ref: "main"
+    effect:
+      git: "https://github.com/0x000000000000000000001/pypurs-effect.git"
+      ref: "main"
+    foldable-traversable:
+      git: "https://github.com/0x000000000000000000001/pypurs-foldable-traversable.git"
+      ref: "main"
+    integers:
+      git: "https://github.com/0x000000000000000000001/pypurs-integers.git"
+      ref: "main"
+    prelude:
+      git: "https://github.com/0x000000000000000000001/pypurs-prelude.git"
+      ref: "main"
+    quickcheck:
+      git: "https://github.com/0x000000000000000000001/pypurs-quickcheck.git"
+      ref: "main"
